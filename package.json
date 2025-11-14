@@ -1,0 +1,15 @@
+{
+  "name": "adam-tugas2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static site for ADAM TUGAS2",
+  "scripts": {
+    "start": "npm run serve",
+    "serve": "http-server -p 5500",
+    "serve:open": "http-server -p 5500 -o",
+    "serve:nocache": "http-server -p 5500 -c-1"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
